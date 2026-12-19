@@ -17,10 +17,10 @@ RSSGlue is inspired by [RSSHub](https://github.com/diygod/rsshub), [Kill-the-new
 ### Supported Feed Sources
 
 - Any RSS/Atom Feed
-- Instagram Accounts ([Example](https://rssglue.subdavis.com/feed/ig-angrycatfish/html))
+- Instagram Accounts ([Example](https://rssglue.radch.net/feed/ig-angrycatfish/html))
 - Facebook Groups
 - Email Newsletters
-- Hackernews ([Example](https://rssglue.subdavis.com/feed/digest-hn/html))
+- Hackernews ([Example](https://rssglue.radch.net/feed/digest-hn/html))
 - Reddit
 - Wordpress ["MEC" Plugin Calendars](https://webnus.net/modern-events-calendar/)
 - Wordpress ["The Events Calendar" Plugin Calendars](https://wordpress.org/plugins/the-events-calendar/)

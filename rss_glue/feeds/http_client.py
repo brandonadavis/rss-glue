@@ -20,7 +20,7 @@ def create_client(
         Configured httpx.Client instance.
     """
     default_headers = {
-        "User-Agent": "RssGlue/2.0 by subdavis",
+        "User-Agent": "RssGlue/2.0 by brandonadavis",
         "Accept": "application/json",
         "Connection": "keep-alive",
     }
@@ -56,7 +56,7 @@ def create_async_client(
         Configured httpx.AsyncClient instance.
     """
     default_headers = {
-        "User-Agent": "RssGlue/2.0 by subdavis",
+        "User-Agent": "RssGlue/2.0 by brandonadavis",
         "Accept": "application/json",
         "Connection": "keep-alive",
     }

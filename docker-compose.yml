@@ -1,6 +1,6 @@
 services:
   rss-glue:
-    image: ghcr.io/subdavis/rss-glue:latest
+    image: ghcr.io/brandonadavis/rss-glue:latest
     ports:
       - "8000:8000"
     volumes:

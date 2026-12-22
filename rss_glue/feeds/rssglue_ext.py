@@ -7,7 +7,7 @@ like score, source feed ID, and source feed type.
 from feedgen.ext.base import BaseExtension, BaseEntryExtension
 from feedgen.util import xml_elem
 
-RSSGLUE_NS = "https://github.com/subdavis/rss-glue/ns/1.0"
+RSSGLUE_NS = "https://github.com/brandonadavis/rss-glue/ns/1.0"
 
 
 class RssGlueExtension(BaseExtension):
